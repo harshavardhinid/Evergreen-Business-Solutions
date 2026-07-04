@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Optional: Adds a smooth scrolling effect for your anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Optional: Removes any default browser highlights on mobile tap */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
